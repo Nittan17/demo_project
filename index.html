@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnlyyLive - Trading &amp; Investment Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="/images/OnlyyLive-PNG.png" alt="OnlyyLive Logo">
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about-us" class="nav-link">About Us</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <div class="broker-dropdown">
+                    <button class="nav-link broker-btn" id="brokerBtn">
+                        <span>Choose Your Broker</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu" id="brokerDropdown">
+                        <a href="#" target="_blank" class="dropdown-item">Octo</a>
+                        <a href="#" target="_blank" class="dropdown-item">Multibank</a>
+                        <a href="#" target="_blank" class="dropdown-item">Express</a>
+                    </div>
+                </div>
+                <a href="#blogs" class="nav-link">Blogs</a>
+                <a href="#contact" class="nav-link">Contact Us</a>
+                <a href="tel:7710301720" class="call-btn"><i class="fas fa-phone"></i> Call</a>
+            </div>
+            <div class="nav-mobile-actions">
+                <button class="broker-icon-btn" id="brokerIconBtn">
+                    <i class="fas fa-briefcase">
+                         <div class="dropdown-menu" id="brokerDropdown">
+                        <a href="#" target="_blank" class="dropdown-item">Octo</a>
+                        <a href="#" target="_blank" class="dropdown-item">Multibank</a>
+                        <a href="#" target="_blank" class="dropdown-item">Express</a>
+                    </div>
+                    </i>
+                </button>
+                <a href="tel:7710301720" class="mobile-call-btn">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="mobile-menu-link">Home</a>
+        <a href="#about-us" class="mobile-menu-link">About Us</a>
+        <a href="#gallery" class="mobile-menu-link">Gallery</a>
+        <a href="#blogs" class="mobile-menu-link">Blogs</a>
+        <a href="#contact" class="mobile-menu-link">Contact Us</a>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-container">
+            <div class="home-left">
+                <h1 class="home-title">OnlyyLive</h1>
+                <p class="home-tagline">Where Strategy Meets Intelligence<br>Empowering Investors with Precision, Discipline &amp; Innovation.</p>
+                <p class="home-desc">Welcome to OnlyyLive, a global Asset Management and Market Advisory House, built on a foundation of trust, discipline, and over 25 years of cumulative market experience.</p>
+                <p class="home-desc">We specialize in Forex, Commodities, Equities, and Crypto Markets, combining human intelligence with AI-driven analytics to create consistent, strategic, and sustainable growth for our clients.</p>
+                <p class="home-desc">At OnlyyLive, we believe markets are not to be predicted — they are to be understood. Our strength lies in reading global trends, macroeconomic shifts, and behavioral data to help you make better, smarter, and safer financial decisions.</p>
+                <div class="home-buttons">
+                    <a href="#blogs" class="btn btn-primary">View More</a>
+                    <button class="btn btn-secondary" id="inquiryBtn">Inquiry Now</button>
+                </div>
+            </div>
+            <div class="home-right">
+                <div class="floating-image">
+                    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#2952a3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#1a3d7a;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="200" cy="200" r="150" fill="url(#grad1)" opacity="0.1"/>
+                        <path d="M200,80 L240,160 L320,180 L260,240 L270,320 L200,280 L130,320 L140,240 L80,180 L160,160 Z" fill="#2952a3" opacity="0.3"/>
+                        <text x="200" y="180" font-size="80" fill="#2952a3" text-anchor="middle" font-weight="bold">₿</text>
+                        <text x="200" y="240" font-size="24" fill="#2952a3" text-anchor="middle">TRADING</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form Popup -->
+    <div class="popup-overlay" id="inquiryPopup">
+        <div class="popup-form">
+            <button class="popup-close" id="closeInquiry">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3>Inquiry Form</h3>
+            <form id="inquiryForm">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="tel" name="mobile" placeholder="Mobile Number" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <select name="service" required>
+                    <option value="">Select Service</option>
+                    <option value="Portfolio Management">Portfolio Management</option>
+                    <option value="Market Analytics">Market Analytics</option>
+                    <option value="AI Trading Systems">AI Trading Systems</option>
+                    <option value="Education & Mentorship">Education &amp; Mentorship</option>
+                </select>
+                <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Core Edge Section -->
+    <section id="core-edge" class="core-edge-section">
+        <div class="container">
+            <h2 class="section-title">Our Core Edge</h2>
+            <div class="core-grid">
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3>Deep Research &amp; Analytics</h3>
+                </div>
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI-Powered Trading Systems</h3>
+                </div>
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Global Market Expertise</h3>
+                </div>
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Transparent Portfolio Management</h3>
+                </div>
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Client-Centric Advisory Approach</h3>
+                </div>
+                <div class="core-card">
+                    <div class="core-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Discipline defines profit, and knowledge builds wealth.</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about-section">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-left">
+                    <h2 class="section-title">Your Trading Partner OnlyyLive</h2>
+                    <p>OnlyyLive is more than a market advisory platform — it's a complete ecosystem of financial intelligence. Our team consists of experienced traders, fund managers, and analysts who've spent decades navigating the volatility of forex, commodities, and digital assets.</p>
+                    <div class="space"></div>
+                    <h3>Our Vision</h3>
+                    <p>To empower investors globally with access to world-class analytics, disciplined strategies, and transparent performance-driven management.</p>
+                    <div class="space"></div>
+                    <h3>Our Mission</h3>
+                    <p>To redefine asset management by blending traditional financial wisdom with modern technological innovation.</p>
+                </div>
+                <div class="about-right">
+                    <div class="visual-grid">
+                        <div class="visual-item"><i class="fas fa-coins"></i></div>
+                        <div class="visual-item"><i class="fas fa-chart-pie"></i></div>
+                        <div class="visual-item"><i class="fas fa-bitcoin"></i></div>
+                        <div class="visual-item"><i class="fas fa-money-bill-trend-up"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fab fa-bitcoin"></i></div>
+                    <p>Bitcoin Trading</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-coins"></i></div>
+                    <p>Crypto Assets</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-chart-line"></i></div>
+                    <p>Market Analysis</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-ethereum"></i></div>
+                    <p>Ethereum Platform</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-dollar-sign"></i></div>
+                    <p>Forex Trading</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-chart-area"></i></div>
+                    <p>Technical Charts</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-balance-scale"></i></div>
+                    <p>Risk Management</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-briefcase"></i></div>
+                    <p>Portfolio</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"><i class="fas fa-gem"></i></div>
+                    <p>Premium Assets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">What We Do</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Portfolio Management &amp; Advisory</h3>
+                    <p>Tailored strategies built to match your risk appetite and financial goals.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Market Analytics &amp; Forecasting</h3>
+                    <p>In-depth research on Forex, Gold, Silver, and Crypto movements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI &amp; Algorithmic Trading Systems</h3>
+                    <p>Proprietary tools for automated signals, strategy optimization, and real-time trade management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>Education &amp; Mentorship</h3>
+                    <p>Practical learning programs designed to teach professional-grade trading, risk management, and market discipline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section id="why-choose" class="why-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose OnlyyLive</h2>
+            <ul class="why-list">
+                <li><i class="fas fa-check-circle"></i> Proven track record of profit-sustained portfolios</li>
+                <li><i class="fas fa-check-circle"></i> Expert team with 25+ years of combined experience</li>
+                <li><i class="fas fa-check-circle"></i> Integrated coverage of Indian &amp; International markets</li>
+                <li><i class="fas fa-check-circle"></i> Technically strong in AI, Automation &amp; Financial Programming</li>
+                <li><i class="fas fa-check-circle"></i> Transparent operations with ethical management structure</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section id="blogs" class="blogs-section">
+        <div class="container">
+            <h2 class="section-title">Our Blogs</h2>
+            <div class="blogs-grid">
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fas fa-coins"></i></div>
+                    <h3>Understanding Forex Market Trends</h3>
+                    <p>Explore the dynamics of global currency markets and how to leverage forex trading for consistent returns.</p>
+                    <button class="btn btn-outline" onclick="openBlog('forex')" style="border: 1px solid rgb(72, 144, 219);">Learn More</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fab fa-bitcoin"></i></div>
+                    <h3>Cryptocurrency Investment Guide</h3>
+                    <p>Dive into the world of Bitcoin, Ethereum, and altcoins with our comprehensive crypto investment strategies.</p>
+                    <button class="btn btn-outline" onclick="openBlog('crypto')" style="border: 1px solid rgb(72, 144, 219);">Learn More</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fas fa-robot"></i></div>
+                    <h3>AI in Trading: The Future</h3>
+                    <p>Discover how artificial intelligence and machine learning are revolutionizing trading strategies and market analysis.</p>
+                    <button class="btn btn-outline" onclick="openBlog('ai')" style="border: 1px solid rgb(72, 144, 219); ">Learn More</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fas fa-chart-line"></i></div>
+                    <h3>Technical Analysis Mastery</h3>
+                    <p>Learn advanced technical analysis techniques including chart patterns, indicators, and price action strategies.</p>
+                    <button class="btn btn-outline" onclick="openBlog('technical')" style="border: 1px solid rgb(72, 144, 219);">Learn More</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Risk Management Essentials</h3>
+                    <p>Master the art of protecting your capital with proven risk management techniques and portfolio diversification.</p>
+                    <button class="btn btn-outline" onclick="openBlog('risk')" style="border: 1px solid rgb(72, 144, 219);">Learn More</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-img"><i class="fas fa-globe"></i></div>
+                    <h3>Global Market Insights</h3>
+                    <p>Stay informed about international market movements, economic indicators, and geopolitical events affecting trading.</p>
+                    <button class="btn btn-outline" onclick="openBlog('global')" style="border: 1px solid rgb(72, 144, 219);">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequent Question and Answer</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What markets does OnlyyLive specialize in?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We operate across Forex, Commodities, Global Indices, and Cryptocurrency markets, both in Indian and international exchanges.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How does OnlyyLive generate signals?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our signals are generated using a mix of AI-based algorithms, fundamental data models, and technical price-action systems designed by experienced traders.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I invest directly through OnlyyLive?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We provide portfolio management and advisory services. Trading execution is done through your registered broker under our advisory structure.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is my data secure?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Our systems are protected with multi-layer encryption and AI-based anomaly detection, ensuring complete privacy and data integrity.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What makes OnlyyLive unique?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our ability to combine human expertise, market experience, and technological precision — ensuring sustainable performance across global markets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Insights Section -->
+    <section id="research" class="research-section">
+        <div class="container">
+            <h2 class="section-title">Research &amp; Insights</h2>
+            <p class="research-intro">Stay updated with daily market analysis, macroeconomic data reports, and trend forecasts by our research desk.</p>
+            <h3>We provide in-depth reports on:</h3>
+            <ul class="research-list">
+                <li><i class="fas fa-arrow-right"></i> Gold, Silver &amp; Crude movements</li>
+                <li><i class="fas fa-arrow-right"></i> Global Currency Flows</li>
+                <li><i class="fas fa-arrow-right"></i> Crypto Trends &amp; Blockchain Adoption</li>
+                <li><i class="fas fa-arrow-right"></i> AI in Trading &amp; Market Sentiment Models</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-left">
+                    <form id="contactForm">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="tel" name="mobile" placeholder="Mobile Number" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                            <button type="reset" class="btn btn-outline">Reset</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="contact-right">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>main bazar hoshiarpur gali no 2 pin code 146001</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>9876543210</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span> help.onlyylive@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3431.4!2d75.9!3d31.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDMwJzAwLjAiTiA3NcKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 style="background-image: url(/images/goldenonlylive.png); background-clip: text; background-position: center; background-size: cover; color: transparent;">OnlyyLive</h3>
+                    <p>A global Asset Management and Market Advisory House, built on trust, discipline, and over 25 years of market experience.</p>
+                    <p>We specialize in Forex, Commodities, Equities, and Crypto Markets.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" onclick="openModal('terms'); return false;">📜 Terms &amp; Conditions</a></li>
+                        <li><a href="#" onclick="openModal('privacy'); return false;">🔒 Privacy Policy</a></li>
+                        <li><a href="#" onclick="openModal('disclaimer'); return false;">Disclaimer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> main bazar hoshiarpur gali no 2 pin code 146001</li>
+                        <li><i class="fas fa-phone"></i> 9876543210</li>
+                        <li><i class="fas fa-envelope"></i> help.onlyylive@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 OnlyyLive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="termsModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('terms')">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Terms &amp; Conditions</h2>
+            <ul>
+                <li>By accessing or using any service of OnlyyLive, you agree to abide by the following terms.</li>
+                <li>All advisory services, analytics, or information provided by OnlyyLive are meant for educational and analytical purposes only.</li>
+                <li>Investment and trading in financial markets involve risk. OnlyyLive, its team, and associates are not responsible for any direct or indirect financial loss.</li>
+                <li>The use of any AI-based tools, trading systems, or automated strategies should be done under personal discretion and awareness of market risk.</li>
+                <li>OnlyyLive reserves the right to modify or update its services, terms, or policies without prior notice.</li>
+                <li>Users are expected to comply with all applicable laws and regulations of their respective jurisdictions.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="privacyModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('privacy')">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Privacy Policy</h2>
+            <ul>
+                <li>Your privacy is of utmost importance to us.</li>
+                <li>OnlyyLive collects limited user information solely for the purpose of providing analytics, advisory, or communication.</li>
+                <li>No personal or financial data is ever shared, sold, or disclosed to third parties.</li>
+                <li>Our digital infrastructure employs advanced encryption and AI-driven security monitoring to ensure data integrity and safety.</li>
+                <li>Users can request data deletion or access at any time in compliance with applicable privacy laws.</li>
+                <li>We value transparency and operate under strict confidentiality standards.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="disclaimerModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('disclaimer')">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Disclaimer</h2>
+            <ul>
+                <li>All information shared by OnlyyLive — including analysis, reports, or market insights — is for educational purposes only.</li>
+                <li>Trading in financial markets, including Forex, Commodities, and Crypto, carries inherent risk.</li>
+                <li>Past performance is not indicative of future results.</li>
+                <li>OnlyyLive and its associates shall not be held liable for any direct, indirect, or consequential losses arising from decisions made based on our research, signals, or analytics.</li>
+                <li>Always consult a licensed financial advisor before making any investment decision.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Blog Detail Modal -->
+    <div class="modal-overlay" id="blogModal">
+        <div class="modal-content blog-modal">
+            <button class="modal-close" onclick="closeBlogModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="blogContent"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
